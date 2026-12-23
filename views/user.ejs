@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>會員中心 - GodShop</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">GameShop</div>
+    <nav class="nav-links">
+      <a href="/">首頁</a>
+      <a href="#">訂單紀錄</a>
+      <a href="#">帳號設定</a>
+    </nav>
+    <div class="nav-user">
+      <span class="nav-user-name">Hi, <%= user.name %></span>
+    </div>
+  </header>
+
+  <main class="container user-container">
+    <section class="user-card">
+      <h2>會員資料</h2>
+      <p><strong>姓名：</strong><%= user.name %></p>
+      <p><strong>Email:</strong><%= user.email %></p>
+      <p><strong>會員等級：</strong><%= user.tier %></p>
+      <p><strong>上次登入時間：</strong><%= user.lastLogin %></p>
+      <p><strong>收件地址：</strong><%= user.address %></p>
+    </section>
+
+    <section class="user-card">
+      <h2>安全提示</h2>
+      <p>此頁面僅供內部員工測試使用，請勿外流 URL 或截圖。</p>
+      <p>如發現任何異常行為，請回報資安團隊。</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 GodShop Inc. Internal Use Only.</p>
+  </footer>
+</body>
+</html>
